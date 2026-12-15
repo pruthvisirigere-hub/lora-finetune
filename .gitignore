@@ -1,0 +1,19 @@
+# Trained adapter weights / training outputs (large, reproducible by re-running)
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint-*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local artifacts
+*.zip
+.DS_Store
+.env

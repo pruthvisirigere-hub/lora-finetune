@@ -1,0 +1,7 @@
+# GPU machine only (Colab/Kaggle). Colab preinstalls torch; do not pin it here.
+transformers
+peft
+trl
+accelerate
+datasets
+bitsandbytes

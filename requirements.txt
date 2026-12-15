@@ -1,0 +1,2 @@
+# CPU-only parts (dataset building + tests). Training deps: requirements-gpu.txt
+pytest
